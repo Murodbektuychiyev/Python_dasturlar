@@ -1,0 +1,8 @@
+ism = "Murodbek"
+yosh = 25
+
+print(ism)
+print(yosh)
+
+# Murodbek
+# 25
