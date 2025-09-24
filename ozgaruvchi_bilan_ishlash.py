@@ -1,3 +1,5 @@
+# 6-dastur: o'zgaruvchi_bilan_ishlash.py
+
 ism = "Murodbek"
 yosh = 25
 

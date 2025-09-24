@@ -1,3 +1,5 @@
+# 7-dastur: doira_yuzasini_topish.py
+
 radius = 5
 pi = 3.14
 yuza = pi*radius**2
